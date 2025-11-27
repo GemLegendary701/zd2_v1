@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Borisov_zd2_v1</string>
+    <string name="textTop">WorldCinema</string>
+    <string name="email">E-mail</string>
+    <string name="emailHint">you@example.com</string>
+    <string name="password">Пароль</string>
+    <string name="yourPassword">Ваш пароль</string>
+    <string name="login">Войти</string>
+    <string name="obs">Обсуждение</string>
+    <string name="izb">Избранное</string>
+    <string name="movies_title">Movies Screen</string>
+    <string name="neww">Новое</string>
+    <string name="witcher">Witcher</string>
+    <string name="jones">Jessica Jones</string>
+    <string name="magicians">Magicians</string>
+</resources>
